@@ -15,6 +15,7 @@ import { useOnlineStatus } from "./hooks/useOnlineStatus";
 import { useNotifications } from "./hooks/useNotifications";
 import { usePushNotifications } from "./hooks/usePushNotifications";
 import { AIChatAssistant } from "./components/common/AIChatAssistant";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 // Lazy loading pages
 const Index = lazy(() => import("./pages/Index"));
@@ -65,6 +66,7 @@ const App = () => (
         <CompareProvider>
           <Toaster />
           <Sonner />
+          <SpeedInsights />
           <BrowserRouter>
             <AuthProvider>
               <PerformanceMonitor />
